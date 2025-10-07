@@ -1,0 +1,18 @@
+﻿@model Product
+<h1>Edit the Price</h1>
+<form asp-action="Edit" method="post">
+    <div>
+        <label>Product Name : @Model.Name</label>
+        <input asp-for="Name" type="hidden"/>
+    </div>
+    <div>
+        <input asp-for="Id" type="hidden" />
+    </div>
+    <div>
+        <label>Price</label>
+        <input asp-for="Price" />
+    </div>
+    <div>
+        <input type="submit" value="Save" />
+    </div>
+</form>

@@ -1,0 +1,17 @@
+﻿@model Product
+
+<table class="table">
+    <tr>
+    <td>Name  </td>
+    <td>@Model.Name</td>
+    </tr>
+    <tr>
+        <td>Id</td>
+        <td>@Model.Id</td>
+    </tr>
+    <tr>
+        <td>Price</td>
+        <td>@Model.Price</td>
+    </tr>
+</table>
+<a asp-action="Index" asp-controller="Product">Index</a>
